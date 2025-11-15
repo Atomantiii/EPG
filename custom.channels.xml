@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<channels>
+<!-- 23.5 E - 12110 H 29900 - M7 Group--><channel id="HistoryEurope.eu">1:0:19:3CFF:C95:3:EB0000:0:0:0:</channel><!-- History HD  --> 
+<!-- 0.8 W - 12687 V 28800 --><channel id="HistoryEurope.eu">1:0:19:71:C:A:E080000:0:0:0:</channel><!-- History PAN EURO HD_Virtual_ENC  --> 
+<channel id="2Mmonde.ma">1:0:1:7:2E18:B0:820000:0:0:0:</channel>
+</channels>
